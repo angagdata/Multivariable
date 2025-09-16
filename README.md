@@ -1,4 +1,4 @@
-# aoex
+# Multivariable
 
 ## Motivation
 
